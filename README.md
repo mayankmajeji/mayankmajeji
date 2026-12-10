@@ -9,10 +9,10 @@ For agencies and businesses I work full-stack, from strategy to servers: block t
 
 ## Free plugins on WordPress.org
 
-- [Enhanced Admin User Search](https://wordpress.org/plugins/enhanced-admin-user-search/)
-- [MenuPilot](https://wordpress.org/plugins/menupilot/): preview-first menu import and export
-- [Smart CAPTCHA Alternative with Cloudflare Turnstile](https://wordpress.org/plugins/smart-captcha-alternative-with-cloudflare-turnstile/)
 - [Ultimate Auditor](https://wordpress.org/plugins/ultimate-auditor/)
+- [Smart CAPTCHA Alternative with Cloudflare Turnstile](https://wordpress.org/plugins/smart-captcha-alternative-with-cloudflare-turnstile/)
+- [MenuPilot](https://wordpress.org/plugins/menupilot/): preview-first menu import and export
+- [Enhanced Admin User Search](https://wordpress.org/plugins/enhanced-admin-user-search/)
 - [WP Full Screen Search](https://wordpress.org/plugins/wp-full-screen-search/)
 - [WP Utility and Performance](https://wordpress.org/plugins/wp-utility-and-performance/)
 
