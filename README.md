@@ -1,26 +1,29 @@
-# 👋 Hi, I’m Mayank Majeji
+# Hi, I'm Mayank
 
-<!--
-**MayankMajeji/mayankmajeji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
+I build WordPress products and websites for businesses.
 
-I'm a **Full Stack WordPress Developer**, **Product Builder**, and **Technical Architect** with 10+ years of experience creating high-performance, scalable digital products for businesses, agencies, and startups across the globe.
+- **[Plugin Auditor](https://pluginauditor.com)**, co-founder: checks WordPress plugins for security and quality issues before they touch your site.
+- **[UnmaskWP](https://unmaskwp.com)**, co-founder: shows the theme and plugins any WordPress site runs.
 
-Currently, I lead WordPress architecture and development as **Lead WordPress Developer at [Knight Agency](https://knightagency.com/)** — designing and maintaining front-end and back-end solutions including **multisite networks**, **WooCommerce eCommerce platforms**, **LearnDash LMS systems**, **WordPress SaaS solutions**, and **custom plugins**, all optimized for **performance**, **security**, **accessibility (WCAG 2.1)**, and **technical SEO**.
+For agencies and businesses I work full-stack, from strategy to servers: block themes, custom blocks, plugins, WooCommerce and LearnDash, hosting, speed and care after launch.
 
-I'm also the **founder and developer of [UnmaskWP](https://unmaskwp.com)** — a WordPress detection and **ecosystem mapping tool** that analyzes themes, plugins, server configurations, DNS records, SEO metadata, and linked social profiles, helping digital professionals with **competitive research** and **technical audits**.
+## Free plugins on WordPress.org
 
-As a **Core Contributor to the WordPress.org open-source project**, I dedicate time weekly to the **Core, Meta, and Polyglots teams**, and maintain several plugins on WordPress.org and GitHub:
+- Enhanced Admin User Search
+- MenuPilot: preview-first menu import and export
+- Smart CAPTCHA Alternative with Cloudflare Turnstile
+- Ultimate Auditor
+- WP Full Screen Search
+- WP Utility and Performance
 
-- [Smart CAPTCHA Alternative with Cloudflare Turnstile](https://wordpress.org/plugins/smart-captcha-alternative-with-cloudflare-turnstile/)
-- [MenuPilot – Preview-First Menu Import & Export](https://wordpress.org/plugins/menupilot/)
-- [Enhanced Admin User Search](https://wordpress.org/plugins/enhanced-admin-user-search/)  
-- [WP Full Screen Search](https://wordpress.org/plugins/wp-full-screen-search/)  
-- [WP Utility and Performance](https://wordpress.org/plugins/wp-utility-and-performance/)
+All six: [profiles.wordpress.org/mayankmajeji](https://profiles.wordpress.org/mayankmajeji/)
 
-Before transitioning full-time into product development and technical leadership, I taught engineering students **C and C++** — which laid the foundation for my structured, extensible approach to software design.
+## Giving back
 
-Outside of work, I enjoy reading, writing clean code, watching anime, and exploring new tech and frameworks.
+I contribute to WordPress in code, community, accessibility and translations: bug fixes in WordPress Core, patch testing for the Test team, WordPress Playground, block patterns in the Pattern Directory, and Hindi translations as a General Translation Editor. I hold 16 WordPress.org badges. I was one of the organizers of WordCamp Bengaluru 2026 and I'm one of the organizers of the WordPress Bengaluru meetups.
 
-Reach me via my website → [mayankmajeji.com](https://mayankmajeji.com)  
-Follow my journey on Twitter → [@mayankmajeji](https://twitter.com/mayankmajeji)
+All of it: [mayankmajeji.com/wordpress-contributions](https://mayankmajeji.com/wordpress-contributions/)
+
+## Find me
+
+[mayankmajeji.com](https://mayankmajeji.com) · [LinkedIn](https://www.linkedin.com/in/mayankmajeji/) · [WordPress.org](https://profiles.wordpress.org/mayankmajeji/) · [X](https://x.com/mayankmajeji)
