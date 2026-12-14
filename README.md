@@ -7,6 +7,8 @@ I build WordPress products and websites for businesses.
 
 For agencies and businesses I work full-stack, from strategy to servers: block themes, custom blocks, plugins, WooCommerce and LearnDash, hosting, speed and care after launch.
 
+Work with me: [for businesses](https://mayankmajeji.com/for-businesses/), [for agencies](https://mayankmajeji.com/for-agencies/), or [website care](https://mayankmajeji.com/care/).
+
 ## Free plugins on WordPress.org
 
 - [Ultimate Auditor](https://wordpress.org/plugins/ultimate-auditor/)
