@@ -22,7 +22,7 @@ All six: [profiles.wordpress.org/mayankmajeji](https://profiles.wordpress.org/ma
 
 ## Giving back
 
-I contribute to WordPress in code, community, accessibility and translations: bug fixes in WordPress Core, patch testing for the Test team, WordPress Playground, block patterns in the Pattern Directory, and Hindi translations as a General Translation Editor. I hold 17 WordPress.org badges. I was one of the organizers of WordCamp Bengaluru 2026 and I'm one of the organizers of the WordPress Bengaluru meetups.
+I contribute to WordPress in code, community, accessibility and translations: bug fixes in WordPress Core, patch testing for the Test team, WordPress Playground, block patterns in the Pattern Directory, and Hindi translations as a General Translation Editor. I hold 18 WordPress.org badges. I was one of the organizers of WordCamp Bengaluru 2026 and I'm one of the organizers of the WordPress Bengaluru meetups.
 
 All of it: [mayankmajeji.com/wordpress-contributions](https://mayankmajeji.com/wordpress-contributions/)
 
